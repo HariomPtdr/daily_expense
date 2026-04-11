@@ -6,7 +6,10 @@
 
 <section class="hero">
     <div class="hero-inner">
-        <div class="hero-badge">Personal Finance Tracker</div>
+        <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Personal Finance Tracker
+        </div>
         <h1 class="hero-title">
             Know where your<br>
             <em>money goes</em>
@@ -24,7 +27,7 @@
     <div class="hero-visual">
         <div class="mock-card">
             <div class="mock-card-header">
-                <span class="mock-label">March 2026</span>
+                <span class="mock-label">April 2026</span>
                 <span class="mock-total">₹12,450</span>
             </div>
             <div class="mock-bars">
@@ -57,24 +60,59 @@
                     <span class="mock-amt">₹1,800</span>
                 </div>
             </div>
+            <div class="mock-divider"></div>
+            <div class="mock-txn-label">Recent</div>
+            <div class="mock-transactions">
+                <div class="mock-txn">
+                    <span class="mock-txn-name">☕ Morning Coffee</span>
+                    <span class="mock-txn-amt">−₹180</span>
+                </div>
+                <div class="mock-txn">
+                    <span class="mock-txn-name">🛒 Groceries</span>
+                    <span class="mock-txn-amt">−₹840</span>
+                </div>
+                <div class="mock-txn">
+                    <span class="mock-txn-name">⚡ Electricity</span>
+                    <span class="mock-txn-amt">−₹2,400</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="stats-strip">
+    <div class="stats-inner">
+        <div class="stat-item fade-in">
+            <span class="stat-num">2,400+</span>
+            <span class="stat-label">active users</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item fade-in fade-in-delay-1">
+            <span class="stat-num">₹12Cr+</span>
+            <span class="stat-label">expenses tracked</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item fade-in fade-in-delay-2">
+            <span class="stat-num">12</span>
+            <span class="stat-label">categories</span>
         </div>
     </div>
 </section>
 
 <section class="features">
     <div class="features-inner">
-        <div class="feature-card">
-            <div class="feature-icon">₹</div>
+        <div class="feature-card fade-in">
+            <div class="feature-icon-wrap">₹</div>
             <h3 class="feature-title">Log expenses instantly</h3>
             <p class="feature-body">Add any expense in seconds. Category, amount, date, description — all in one simple form.</p>
         </div>
-        <div class="feature-card">
-            <div class="feature-icon">◎</div>
+        <div class="feature-card fade-in fade-in-delay-1">
+            <div class="feature-icon-wrap">◎</div>
             <h3 class="feature-title">Understand your patterns</h3>
             <p class="feature-body">See exactly where your money goes with category breakdowns and monthly summaries.</p>
         </div>
-        <div class="feature-card">
-            <div class="feature-icon">◷</div>
+        <div class="feature-card fade-in fade-in-delay-2">
+            <div class="feature-icon-wrap">◷</div>
             <h3 class="feature-title">Filter by time period</h3>
             <p class="feature-body">View your spending for any date range — last week, last month, or a custom period.</p>
         </div>
@@ -82,7 +120,7 @@
 </section>
 
 <section class="cta-section">
-    <div class="cta-inner">
+    <div class="cta-inner fade-in">
         <h2 class="cta-title">Ready to take control?</h2>
         <p class="cta-body">Join thousands of people who track their expenses with Spendly.</p>
         <a href="{{ url_for('register') }}" class="btn-primary">Create free account</a>

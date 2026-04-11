@@ -5,41 +5,68 @@
 {% block content %}
 
 <section class="auth-section">
-    <div class="auth-container">
 
-        <div class="auth-header">
-            <h1 class="auth-title">Welcome back</h1>
-            <p class="auth-subtitle">Sign in to your Spendly account</p>
+    <div class="auth-panel">
+        <div class="auth-panel-brand">
+            <span class="brand-icon">◈</span>
+            <span>Spendly</span>
         </div>
-
-        <div class="auth-card">
-            {% if error %}
-            <div class="auth-error">{{ error }}</div>
-            {% endif %}
-
-            <form method="POST" action="/login">
-                <div class="form-group">
-                    <label for="email">Email address</label>
-                    <input type="email" id="email" name="email"
-                           class="form-input" placeholder="hariom@example.com"
-                           required autofocus>
-                </div>
-                <div class="form-group">
-                    <label for="password">Password</label>
-                    <input type="password" id="password" name="password"
-                           class="form-input" placeholder="Your password"
-                           required>
-                </div>
-                <button type="submit" class="btn-submit">Sign in</button>
-            </form>
+        <p class="auth-panel-quote">"A budget is telling your money where to go instead of wondering where it went."</p>
+        <p class="auth-panel-author">— Dave Ramsey</p>
+        <div class="auth-panel-perks">
+            <div class="auth-perk">
+                <span class="auth-perk-dot"></span>
+                Track every rupee with ease
+            </div>
+            <div class="auth-perk">
+                <span class="auth-perk-dot"></span>
+                Visualise your spending patterns
+            </div>
+            <div class="auth-perk">
+                <span class="auth-perk-dot"></span>
+                Stay in control of your finances
+            </div>
         </div>
-
-        <p class="auth-switch">
-            Don't have an account?
-            <a href="{{ url_for('register') }}">Create one free</a>
-        </p>
-
     </div>
+
+    <div class="auth-form-side">
+        <div class="auth-container">
+
+            <div class="auth-header">
+                <h1 class="auth-title">Welcome back</h1>
+                <p class="auth-subtitle">Sign in to your Spendly account</p>
+            </div>
+
+            <div class="auth-card">
+                {% if error %}
+                <div class="auth-error">{{ error }}</div>
+                {% endif %}
+
+                <form method="POST" action="/login">
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email"
+                               class="form-input" placeholder="hariom@example.com"
+                               required autofocus>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password"
+                               class="form-input" placeholder="Your password"
+                               required>
+                    </div>
+                    <button type="submit" class="btn-submit">Sign in</button>
+                </form>
+            </div>
+
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="{{ url_for('register') }}">Create one free</a>
+            </p>
+
+        </div>
+    </div>
+
 </section>
 
 {% endblock %}
